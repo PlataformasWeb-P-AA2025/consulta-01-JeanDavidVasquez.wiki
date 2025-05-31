@@ -46,3 +46,27 @@ Instalamos MongoDB
 ```bash
 sudo apt-get install -y mongodb-org
 ```
+
+## Número 7: Iniciar MongoDB.
+
+Podemos iniciar MONGODB emitiendo el siguiente comando:
+
+```bash
+sudo systemctl start mongod
+```
+
+## Número 8: Verifique que MongoDB se haya iniciado correctamente.
+
+Verificamos si esta todo correcto.
+
+```bash
+sudo systemctl status mongod
+```
+
+## Número 9: Comience a utilizar MongoDB.
+
+Comience a utilizar MongoDB.
+
+```bash
+mongosh
+```
