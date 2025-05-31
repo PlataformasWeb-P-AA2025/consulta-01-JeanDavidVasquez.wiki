@@ -7,5 +7,4 @@ Antes de instalar MongoDB, debemos asegurarnos de que los índices de los paquet
 ```bash
 sudo apt update
 
-![Descripción opcional](https://home/jeanproject/Imágenes/Capturas de pantalla/)
 
