@@ -84,3 +84,9 @@ Comience a utilizar MongoDB.
 mongosh
 ```
 ![](https://github.com/PlataformasWeb-P-AA2025/consulta-01-JeanDavidVasquez/blob/main/imagenes/cap9.png)
+
+## Número 10: BIBLIOGRAFIA
+
+https://www-mongodb-com.translate.goog/docs/manual/tutorial/install-mongodb-on-ubuntu/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc&_x_tr_hist=true#std-label-install-mdb-community-ubuntu
+
+https://www.swhosting.com/es/comunidad/manual/como-instalar-mongodb-en-tu-servidor-linux
