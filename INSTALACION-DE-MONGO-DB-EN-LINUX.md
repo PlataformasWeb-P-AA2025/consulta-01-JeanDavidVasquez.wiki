@@ -17,3 +17,32 @@ Si no esta debemos instalarlo.
 ```bash
 sudo apt-get install gnupg curl
 ```
+
+## Número 3: Clave pública GPG de MongoDB
+
+Una vez comprobado, deberemos importar la clave pública GPG de MongoDB, ejecutando el siguiente comando:
+
+```bash
+curl -fsSL https://pgp.mongodb.com/server-6.0.asc | sudo gpg -o /usr/share/keyrings/mongodb-server-6.0.gpg --dearmor
+```
+
+## Número 4: Añadimos el repositorio de MongoDB
+
+```bash
+echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-6.0.gpg ] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/6.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-6.0.list
+```
+
+## Número 5: Actualiza la lista de repositorios
+
+El comando anterior actualizará la lista de repositorios y de paquetes disponibles, incluyendo el nuevo repositorio de MongoDB que hemos añadido en el paso anterior.
+
+```bash
+apt-get update
+```
+## Número 6: Instala MongoDB mediante el gestor de paquetes
+
+Instalamos MongoDB
+
+```bash
+sudo apt-get install -y mongodb-org
+```
